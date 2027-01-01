@@ -10,7 +10,7 @@
 <link rel="canonical" href="https://rommelrosales.art/">
 <meta property="og:type" content="website"><meta property="og:url" content="https://rommelrosales.art/">
 <meta property="og:title" content="RommelRosales.art | Coming soon"><meta property="og:description" content="Foto, filming y cine.">
-<meta property="og:image" content="https://rommelrosales.art/compartir.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image" content="https://rommelrosales.art/compartir.jpg?v=8"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <style>
 @font-face{font-family:"Cormorant Garamond";src:url(cormorant.woff2);font-display:swap}
@@ -54,7 +54,7 @@ html.cerrado,.cerrado body{overflow:hidden;overscroll-behavior:none}.cerrado .in
 </style>
 <header class="menu" id="menu">
   <a href="#rommel">Foto y cine</a><a href="#sobre-mi">Sobre mí</a><a href="#contacto">Contacto</a>
-  <a class="hablar" href="https://wa.link/op80y7" target="_blank" rel="noopener">Cuéntame tu proyecto</a>
+  <a class="hablar" href="https://wa.me/50765007135?text=Hola%20Rommel%2C%20deseo%20agendar%20una%20reuni%C3%B3n." target="_blank" rel="noopener">Cuéntame tu proyecto</a>
 </header>
 <main>
 <section class="intro" id="intro" aria-label="Intro de RommelRosales.art. Coming soon.">
@@ -84,7 +84,7 @@ html.cerrado,.cerrado body{overflow:hidden;overscroll-behavior:none}.cerrado .in
 @media(max-width:760px){.sobre{grid-template-columns:minmax(0,1fr);gap:40px;padding-block:84px}.sobre img{width:min(58vw,280px)}}
 </style>
 <section class="sobre" id="sobre-mi">
-  <img src="retrato.jpg" width="1200" height="1500" loading="lazy" alt="Rommel Rosales en el bosque, con chaqueta roja y mochila, mirando hacia arriba">
+  <img src="retrato.jpg?v=8" width="1200" height="1500" loading="lazy" alt="Rommel Rosales en el bosque, con chaqueta roja y mochila, mirando hacia arriba">
   <div>
     <h2>Sobre mí</h2>
     <p>Soy Rommel Rosales, fotógrafo y filmmaker panameño. Cuento historias auténticas con un enfoque documental y una visión comercial.</p>
@@ -124,7 +124,7 @@ html.cerrado,.cerrado body{overflow:hidden;overscroll-behavior:none}.cerrado .in
 <section class="contacto" id="contacto">
   <video id="mar" src="mar.mp4" poster="mar.jpg" muted playsinline loop preload="metadata" aria-hidden="true"></video>
   <h2>Cuéntame tu proyecto</h2>
-  <a class="btn" href="https://wa.link/op80y7" target="_blank" rel="noopener" aria-label="Escríbeme aquí, por WhatsApp">Escríbeme aquí</a>
+  <a class="btn" href="https://wa.me/50765007135?text=Hola%20Rommel%2C%20deseo%20agendar%20una%20reuni%C3%B3n." target="_blank" rel="noopener" aria-label="Escríbeme aquí, por WhatsApp">Escríbeme aquí</a>
   <footer class="pie">
     <a class="mail" href="mailto:info@cine-vibes-studios.com">info@cine-vibes-studios.com</a><a href="https://www.instagram.com/rommel_art/" target="_blank" rel="noopener">@rommel_art</a><i></i><a href="https://www.cine-vibes-studios.com" target="_blank" rel="noopener">cine-vibes-studios.com</a>
     <p class="firma">Design by: <a href="https://threesixtymov.com" target="_blank" rel="noopener">THREESIXTY</a></p>
@@ -136,7 +136,7 @@ html.cerrado,.cerrado body{overflow:hidden;overscroll-behavior:none}.cerrado .in
   const $=i=>document.getElementById(i),quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
   // Intro: vertical en celular, horizontal en computadora
   const v=matchMedia('(max-aspect-ratio:1/1)').matches?'v':'h',corre=$('corre'),bucle=$('bucle'),intro=$('intro'),son=$('sonido');
-  intro.classList.add(v);corre.src=`intro-${v}.mp4`;bucle.src=`loop-${v}.mp4`;bucle.poster=`poster-${v}.jpg`;
+  intro.classList.add(v);corre.src=`intro-${v}.mp4?v=8`;bucle.src=`loop-${v}.mp4?v=8`;bucle.poster=`poster-${v}.jpg?v=8`;
   // El menú sale junto con COMING SOON y la línea de abajo del video; hasta ahí la página queda fija
   const CIERRE=17.9,marca=()=>intro.classList.contains('fin')||corre.currentTime>=CIERRE;
   const raiz=document.documentElement,resto=[...document.querySelectorAll('main>section:not(#intro)')],m=$('menu');
