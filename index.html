@@ -36,7 +36,7 @@ a{color:inherit}a:focus-visible,button:focus-visible{outline:2px solid currentCo
 .menu{text-shadow:0 1px 14px #0009}
 @media(max-width:900px){.menu .hablar{display:none}}
 .intro{position:relative;height:100vh;height:100svh;overflow:hidden;background:#000}
-.intro video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% 50%}
+.intro video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
 /* Vertical: en pantallas anchas (tableta, ventana cuadrada) se ve completo, con los lados fundidos. Horizontal: la altura sigue al ancho */
 .intro.v{height:min(100svh,194vw)}.intro.v video{object-position:50% 50%}
 @media(min-aspect-ratio:62/100){.intro.v video{left:50%;right:auto;width:56.25svh;transform:translateX(-50%)}
@@ -77,11 +77,11 @@ html.cerrado,.cerrado body{overflow:hidden;overscroll-behavior:none}.cerrado .in
 </section>
 
 <style>
-.sobre{background:var(--niebla);color:var(--tinta);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr)}
-.sobre img{display:block;width:100%;height:100%;min-height:100svh;object-fit:cover;object-position:50% 20%}
-.sobre div{align-self:center;padding:120px var(--pad) 90px clamp(28px,7vw,120px)}
-.sobre p{max-width:33em;margin-top:1.15em}.sobre h2+p{font:400 clamp(24px,2.3vw,33px)/1.3 "Cormorant Garamond",Georgia,serif;margin-top:1.3em;max-width:22em}
-@media(max-width:760px){.sobre{grid-template-columns:minmax(0,1fr)}.sobre img{min-height:0;height:auto;aspect-ratio:4/5}.sobre div{padding:56px var(--pad) 76px}}
+.sobre{background:var(--niebla);color:var(--tinta);display:grid;grid-template-columns:minmax(0,340px) minmax(0,30em);justify-content:center;align-items:center;gap:clamp(48px,8vw,130px);padding:clamp(90px,13vw,190px) var(--pad)}
+.sobre img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.sobre h2{font-size:clamp(30px,2.7vw,42px);line-height:1.1}
+.sobre p{margin-top:1.1em;font-size:16px;color:#4a504c}.sobre h2+p{color:var(--tinta)}
+@media(max-width:760px){.sobre{grid-template-columns:minmax(0,1fr);gap:40px;padding-block:84px}.sobre img{width:min(58vw,280px)}}
 </style>
 <section class="sobre" id="sobre-mi">
   <img src="retrato.jpg" width="1200" height="1500" loading="lazy" alt="Rommel Rosales en el bosque, con chaqueta roja y mochila, mirando hacia arriba">
